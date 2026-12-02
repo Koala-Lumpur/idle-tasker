@@ -1,6 +1,8 @@
 <script lang="ts">
   import { invoke } from "@tauri-apps/api/core";
 
+  import Task from "../components/Task.svelte";
+
   let name = $state("");
   let greetMsg = $state("");
 
@@ -14,45 +16,12 @@
 <main class="container">
   <h1>Project Title</h1>
 
-  <div class="task-container">
-    <div class="checkbox"></div>
-    <p class="task-name-text">Test task</p>
-  </div>
+  <Task />
+  <Task />
+  <Task />
 </main>
 
 <style>
-
-.task-container {
-  display: flex;
-  gap: 20px;
-  padding: 0 10px;
-  flex-direction: row;
-  background-color: #16294D;
-  height: 36px; 
-  color: #FFFFE5;
-  text-align: left;
-  justify-content: left;
-  align-items: center;
-  border-style: solid;
-  border-color: #24355B;
-  border-width: 2px;
-  border-radius: 0 15px 15px 0;
-}
-
-.checkbox {
-  width: 20px;
-  height:20px;
-  outline-style: solid;
-  outline-width: 2px;
-  outline-color: #FFFFE5;
-}
-
-.task-name-text {
-  font-size: 1.3rem;
-  padding: 0;
-  margin: 0;
-}
-
 .logo.vite:hover {
   filter: drop-shadow(0 0 2em #747bff);
 }
@@ -83,6 +52,7 @@
   flex-direction: column;
   justify-content: center;
   text-align: center;
+  gap: 10px;
 }
 
 .logo {
