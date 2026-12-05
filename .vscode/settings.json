@@ -1,3 +1,23 @@
 {
+  // 1. Master switch for Inlay Hints across all languages
+  "editor.inlayHints.enabled": "on",
+
+  // 2. Tell rust-analyzer where Tauri's Cargo.toml actually lives
+  "rust-analyzer.linkedProjects": [
+    "./src-tauri/Cargo.toml"
+  ],
+  "rust-analyzer.inlayHints.typeHints.enable": true,
+  "rust-analyzer.inlayHints.parameterHints.enable": true,
+  "rust-analyzer.inlayHints.chainingHints.enable": true,
+
+  // 3. Turn on TypeScript & Svelte (<script lang="ts">) Inlay Hints
+  // (These are OFF by default in VS Code)
+  "typescript.inlayHints.parameterNames.enabled": "all",
+  "typescript.inlayHints.variableTypes.enabled": true,
+  "typescript.inlayHints.functionLikeReturnTypes.enabled": true,
+  "typescript.inlayHints.parameterTypes.enabled": true,
+  "typescript.inlayHints.propertyDeclarationTypes.enabled": true,
+
+  // 4. Let .ts files understand .svelte imports
   "svelte.enable-ts-plugin": true
 }
